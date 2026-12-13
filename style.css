@@ -183,3 +183,10 @@ h2{font-family:var(--cond);font-weight:700;font-size:clamp(38px,5vw,56px);line-h
   .nav{gap:14px}
   .top .btn{display:none}
 }
+
+/* 2026-12-13: pre-launch — "Coming soon" instead of the template request */
+.soon{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:2px solid var(--amber);color:var(--amber);font:600 15px/1 var(--body)}
+.btn-soon{cursor:default}
+.btn-soon:hover{background:var(--amber)}
+.hero .small a{color:#fff}
+@media (max-width:520px){.top .soon{display:none}}
