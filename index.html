@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trucker Back Office — You drive. We file.</title>
+<meta name="description" content="The back office for owner-operator truck drivers: fuel, tolls, rate confirmations, pay statements and repairs filed into your own Google Sheet.">
+<meta name="theme-color" content="#0c2049">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Trucker Back Office home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1d5fe0"/><path d="M7 25V14.5c0-.8.7-1.5 1.5-1.5H22v12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M22 17h5.2c.5 0 1 .2 1.3.6l3.9 4.6c.4.4.6.9.6 1.5V25H22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="2.8" fill="#f2a516" stroke="#fff" stroke-width="1.6"/><circle cx="27.5" cy="27.5" r="2.8" fill="#f2a516" stroke="#fff" stroke-width="1.6"/></svg><b>Trucker Back Office</b></a>
+  <nav class="nav" aria-label="Main"><a href="index.html#how" class="hide-m">How it works</a><a href="index.html#data" class="hide-m">Your data</a><a href="support.html" class="">Support</a><a class="btn btn-amber" href="mailto:chughtaik@gmail.com?subject=Trucker%20Back%20Office%20template%20request&body=Hi%2C%20please%20send%20me%20the%20Trucker%20Back%20Office%20template%20link.%0A%0AMy%20Google%20email%3A%20">Get the template</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+  <div class="hero-copy">
+    <h1 id="h1"><span>You drive.</span><span>We file.</span></h1>
+    <p class="lead">The back office for owner-operators. Snap a fuel receipt, forward a rate con, drop in a pay statement. Trucker Back Office reads it, files it in your own books and has it ready for IFTA, your accountant and tax time.</p>
+    <div class="cta">
+      <a class="btn btn-amber" href="mailto:chughtaik@gmail.com?subject=Trucker%20Back%20Office%20template%20request&body=Hi%2C%20please%20send%20me%20the%20Trucker%20Back%20Office%20template%20link.%0A%0AMy%20Google%20email%3A%20">Get the template</a>
+      <a class="btn btn-line" href="#how">See where your paperwork goes</a>
+    </div>
+    <p class="small">Free while we are in early access. Runs in your own Google account.</p>
+  </div>
+  <div class="receipt-stage" aria-label="A fuel receipt stamped Filed, Fuel ledger">
+    <div class="receipt" aria-hidden="true">
+      <div class="c big">FUEL STOP #214</div>
+      <div class="c">HWY 401 · WOODSTOCK ON</div>
+      <hr>
+      <div class="row"><span>12/11/26</span><span>06:42</span></div>
+      <div class="row"><span>PUMP 07</span><span>DIESEL</span></div>
+      <hr>
+      <div class="row"><span>412.60 L</span><span>@1.669</span></div>
+      <div class="row"><span>DEF 18.9 L</span><span>27.40</span></div>
+      <hr>
+      <div class="row tot"><span>TOTAL CAD</span><span>$716.04</span></div>
+      <div class="row"><span>CARD ****1111</span><span>APPROVED</span></div>
+      <hr>
+      <div class="c">ODO 612,480 KM</div>
+      <div class="stamp-room"></div>
+      <div class="c">THANK YOU · DRIVE SAFE</div>
+    </div>
+    <div class="stamp" aria-hidden="true"><strong>FILED</strong><span>Fuel ledger · IFTA ON</span></div>
+  </div>
+</div></section>
+
+<section id="how" aria-labelledby="h-how"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="h-how">Where your paperwork goes</h2>
+    <p>Every piece of paper a truck makes has a place in your books. Send it in the way you already get it, and Trucker Back Office puts it there.</p>
+  </div>
+  <table class="ledger">
+    <thead><tr><th scope="col">What you have</th><th scope="col">How you send it</th><th scope="col">Where it lands</th></tr></thead>
+    <tbody>
+      <tr><td>Fuel receipt</td><td>Photo from your phone, or the card company's email</td><td><span class="to">Fuel ledger</span><span class="to">IFTA by province</span></td></tr>
+      <tr><td>Fuel card statement</td><td>Upload the PDF or CSV</td><td><span class="to">Card match</span> every line checked against your receipts</td></tr>
+      <tr><td>Toll notice</td><td>E-ZPass and toll emails are picked up from Gmail</td><td><span class="to">Tolls</span></td></tr>
+      <tr><td>Rate confirmation</td><td>Forward the email, or upload it</td><td><span class="to">Trip log</span> load, miles and rate</td></tr>
+      <tr><td>Carrier pay statement</td><td>Upload the PDF</td><td><span class="to">Settlements</span> profit per load and per mile</td></tr>
+      <tr><td>Scale ticket</td><td>Photo</td><td><span class="to">Scale tickets</span></td></tr>
+      <tr><td>Repair or parts invoice</td><td>Photo or PDF</td><td><span class="to">Repairs</span><span class="to">Reminders</span> oil changes and inspections by odometer</td></tr>
+    </tbody>
+  </table>
+  <p class="ledger-note">If something is missing from a document, like a province or a card, Trucker Back Office asks you before it saves. Nothing goes into your books until you confirm it, and duplicates are caught before they post.</p>
+</div></section>
+
+<section id="data" class="band" aria-labelledby="h-data"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="h-data">Your books stay in your Google account</h2>
+    <p>Trucker Back Office is a copy you own, not a website that holds your numbers. It runs inside your Google account, on your Google Sheet, Drive and Gmail.</p>
+  </div>
+  <div class="flow">
+    <div class="box yours"><h3>Your Google account</h3><p>Your ledgers in your Google Sheet. Your receipts in your Drive. Your email stays in your Gmail. You can share it with your accountant or bookkeeper when you choose.</p></div>
+    <div class="wall" aria-hidden="true">No connection</div>
+    <div class="box us"><h3>Us</h3><p>We publish updates. We cannot open your spreadsheet, your email or your files, and nothing from your books is sent to us.</p></div>
+  </div>
+  <div class="promises">
+    <div><h3>Not sold, not shared</h3><p>Your data is never sold, shared, used for ads or used to train AI.</p></div>
+    <div><h3>Your phone is the office</h3><p>Works on your phone like an app, and on any computer with a browser.</p></div>
+    <div><h3>Leave any time</h3><p>Stop using it and everything stays in your Drive, in a normal Google Sheet you can open forever.</p></div>
+  </div>
+</div></section>
+
+<section id="start" aria-labelledby="h-start"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="h-start">Get set up in an evening</h2>
+    <p>You need a Google account. A business Gmail is best, so your fuel and toll emails are already there.</p>
+  </div>
+  <ol class="steps">
+    <li><h3>Ask for the template</h3><p>Email us and we send you the Trucker Back Office link.</p></li>
+    <li><h3>Make your copy</h3><p>Open the link and choose Make a copy. It is now yours, in your Drive.</p></li>
+    <li><h3>Follow the setup wizard</h3><p>Your company, carriers, truck and cards. Every step says what it asks and why.</p></li>
+  </ol>
+  <div class="start-cta"><a class="btn btn-amber" href="mailto:chughtaik@gmail.com?subject=Trucker%20Back%20Office%20template%20request&body=Hi%2C%20please%20send%20me%20the%20Trucker%20Back%20Office%20template%20link.%0A%0AMy%20Google%20email%3A%20">Get the template</a><a href="support.html">Questions? Read Support</a></div>
+</div></section>
+
+<section aria-labelledby="h-upd" style="padding-top:0"><div class="wrap">
+  <div class="updater">
+    <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#e8f0fe"/><path d="M18 30a10 10 0 0 0 18.6 4.6M38 26a10 10 0 0 0-18.6-4.6" fill="none" stroke="#1d5fe0" stroke-width="3" stroke-linecap="round"/><path d="M19 15.5v6.5h6.5M37 40.5V34h-6.5" fill="none" stroke="#1d5fe0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div>
+      <h2 id="h-upd">TBO Updater</h2>
+      <p>When a new version of Trucker Back Office is out, the Update button on your Hub turns red. Tap it and the TBO Updater installs the new version into your copy. Your link stays the same.</p>
+      <p>It changes only the app's code, saves your current code to your Google Drive first, and never opens your spreadsheet, email or records.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div>Trucker Back Office is made by 2575540 Ontario Inc., Ontario, Canada.<br><a href="mailto:chughtaik@gmail.com">chughtaik@gmail.com</a></div>
+  <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a></nav>
+</div></footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter></svg>
+</body>
+</html>
