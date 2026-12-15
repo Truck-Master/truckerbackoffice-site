@@ -1,0 +1,24 @@
+# Trucker Back Office
+
+> Trucker Back Office (TBO) is the back office for owner-operator truck drivers. A driver snaps a fuel receipt, forwards a rate confirmation or drops in a pay statement, and TBO reads it, asks about anything missing, and files it into the driver's own Google Sheet, ready for IFTA, the accountant and tax time. Built in Ontario, Canada, by a working owner-operator. Not yet open to the public: early access is by email at support@truckerbackoffice.com.
+
+Key facts:
+
+- Each driver gets their own copy, which runs inside their own Google account (Google Sheets, Drive and Gmail). The books stay there; TBO's makers cannot open them.
+- Nothing is saved until the driver confirms it, and duplicates are caught before they post.
+- Documents it handles: fuel receipts, fuel card statements (PDF or CSV), toll notices including E-ZPass emails, rate confirmations, carrier pay statements, scale tickets, repair and parts invoices.
+- What it produces: fuel ledger and IFTA by province, card matching, tolls, trip log with load, miles and rate, settlements with profit per load and per mile, repair reminders by odometer.
+- Works on a phone like an app and on any computer with a browser.
+- Updates arrive through the TBO Updater, which changes only the app's code and saves a backup of the current code to the driver's Drive first.
+- Driver data is never sold, shared, used for ads or used to train AI.
+
+## Pages
+
+- [Home](https://www.truckerbackoffice.com/): what TBO does, where each document lands, how setup works
+- [Support](https://www.truckerbackoffice.com/support.html): getting started, the Google warning screen, updating, removing access
+- [Privacy Policy](https://www.truckerbackoffice.com/privacy.html): what TBO and the TBO Updater can access and what they never collect
+- [Terms of Use](https://www.truckerbackoffice.com/terms.html)
+
+## Contact
+
+- support@truckerbackoffice.com
